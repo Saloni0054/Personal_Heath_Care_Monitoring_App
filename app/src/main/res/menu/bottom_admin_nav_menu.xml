@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_home_add_exercise_video"
+        android:icon="@drawable/icon_add_exercisevideo"
+        android:title="Exercise Video"
+        />
+
+    <item
+        android:id="@+id/menu_home_admin_receive_request_for_diet"
+        android:icon="@drawable/icon_received_request_for_diet"
+        android:title="Receive Request Diet"
+        />
+
+    <item
+        android:id="@+id/menu_home_admin_received_appointment"
+        android:icon="@drawable/icon_received_appointment"
+        android:title="Received Appointment" />
+
+    <item
+        android:id="@+id/menu_home_admin_my_profile"
+        android:icon="@drawable/icon_admin_profile"
+        android:title="Profile" />
+
+</menu>

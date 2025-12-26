@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp"
+    android:background="@drawable/whitecircle"
+    android:fillViewport="true"
+    tools:context=".HomeActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:layout_marginTop="50dp">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cv_my_profile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="40dp"
+            app:cardElevation="16dp">
+            
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg"
+                android:padding="16dp">
+
+                <ImageView
+                    android:id="@+id/img_view_profile_image"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_gravity="center"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="20dp"
+                    android:src="@drawable/profileimage" />
+                
+                <TextView
+                    android:id="@+id/tv_view_profile_name_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile Name"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+                
+                <TextView
+                    android:id="@+id/tv_view_profile_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Name"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_mobile_no_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile Mobile No"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_mobile_no"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Mobile Number"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_email_id_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile Email ID"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_email_id"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Email Id"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    />
+
+
+                <TextView
+                    android:id="@+id/tv_view_profile_weight_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile Weight"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_weight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Weight"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_dob_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile DOB"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_dob"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="DOB"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_gender_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile Gender"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_gender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Gender"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_marrital_status_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile Marrital Status"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_marrital_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Marrital Status"
+                    android:textSize="16sp"
+                    android:textColor="@color/white"
+                    />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_username_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Profile Username"
+                    android:textSize="16sp"
+                    android:textColor="@color/raddies_500"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_view_profile_Username"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="sans-serif-condensed-medium"
+                    android:text="Username"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_home_diet"
+        android:icon="@drawable/icon_diet"
+        android:title="Diet"
+        android:menuCategory="secondary"/>
+
+    <item
+        android:id="@+id/menu_home_my_exercise"
+        android:icon="@drawable/icon_exercise_video"
+        android:title="Exercise Video"
+        android:menuCategory="secondary"/>
+
+    <item
+        android:id="@+id/menu_appoint_dr"
+        android:icon="@drawable/icon_appoint_dr"
+        android:title="My Booking"
+        android:menuCategory="secondary"/>
+
+    <item
+        android:id="@+id/menu_home_view_ongoningmedicineandhistory"
+        android:icon="@drawable/icon_ongoing_medician_and_history"
+        android:title="On Going Medicine and History"
+        android:menuCategory="secondary"/>
+
+
+    <item
+        android:id="@+id/menu_home_my_profile"
+        android:icon="@drawable/icon_profile"
+        android:title="My Profile"
+        android:menuCategory="secondary"/>
+
+</menu>
